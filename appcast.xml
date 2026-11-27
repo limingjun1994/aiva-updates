@@ -3,6 +3,23 @@
     <channel>
         <title>AIVA</title>
         <item>
+            <title>1.1.2</title>
+            <pubDate>Sat, 28 Nov 2026 01:46:37 +0800</pubDate>
+            <link>https://github.com/limingjun1994/aiva-updates/releases</link>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# AIVA 1.1.2
+
+修复 idle 自我唤醒被长驻 ASR 标志永久推迟的问题。
+]]></description>
+            <enclosure url="https://github.com/limingjun1994/aiva-updates/releases/download/v1.1.2/AIVA-1.1.2.zip" length="65903697" type="application/octet-stream" sparkle:edSignature="JBNCHZWlr+wHPMrE+VZnVgFA4OhMsks9Yda2O/Ewu9HcF2g/MQwVXkuCr5Ol2b4OwL8r+XrOxcidm4ojOQNcBQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/limingjun1994/aiva-updates/releases/download/v1.1.2/AIVA4-3.delta" sparkle:deltaFrom="3" length="13610" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="sPHE4/gKAMHdl9iHwkvugPJ8UywXbasW81GbIqDTATWj15d164ybAaBFjui+zlvKxKa+cfQHG/sg5TLWrra0Bw=="/>
+                <enclosure url="https://github.com/limingjun1994/aiva-updates/releases/download/v1.1.2/AIVA4-2.delta" sparkle:deltaFrom="2" length="14826" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AeLV9Fu/6QIWOb5qEYEzxOgyx5E4zVI7ccMn8gjzqWbFgCHVMItwqVo3j+yH/+p7kEUSNpoPW2kSEGXlPA2pAQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.1.1</title>
             <pubDate>Fri, 27 Nov 2026 23:14:08 +0800</pubDate>
             <link>https://github.com/limingjun1994/aiva-updates/releases</link>
@@ -13,7 +30,7 @@
 
 自动更新测试版本。
 ]]></description>
-            <enclosure url="https://github.com/limingjun1994/aiva-updates/releases/download/v1.1.1/AIVA-1.1.1.zip" length="65903205" type="application/octet-stream" sparkle:edSignature="1uGDBDxvnt3t+vglnF6BtmEgN/xoLx2a37c0T2BHldDHl9GwKkTPdeejmDaM2iusjjhr4WkfXl/uCVGCFdZ4BQ=="/>
+            <enclosure url="https://github.com/limingjun1994/aiva-updates/releases/download/v1.1.2/AIVA-1.1.1.zip" length="65903205" type="application/octet-stream" sparkle:edSignature="1uGDBDxvnt3t+vglnF6BtmEgN/xoLx2a37c0T2BHldDHl9GwKkTPdeejmDaM2iusjjhr4WkfXl/uCVGCFdZ4BQ=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/limingjun1994/aiva-updates/releases/download/v1.1.1/AIVA3-2.delta" sparkle:deltaFrom="2" length="13582" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="t2qKQPudTxjuCUfI6bOtei5683rKp/wl+6494HwSyMHKPJpr03O2JCLji3PZMCDyR9xBGiwUZfPOIuagg6GPCQ=="/>
             </sparkle:deltas>
@@ -29,7 +46,7 @@
 
 自动更新版本。
 ]]></description>
-            <enclosure url="https://github.com/limingjun1994/aiva-updates/releases/download/v1.1.1/AIVA-1.1.0.zip" length="65903180" type="application/octet-stream" sparkle:edSignature="oISs2x/E2iW3Dd2RpnDG6VGhYP78rSHGZOcaC2AMhRvMlvY0wOLC7C3/KJd+GvyZjcS9pV9pDU+OXqBSqx0dCA=="/>
+            <enclosure url="https://github.com/limingjun1994/aiva-updates/releases/download/v1.1.2/AIVA-1.1.0.zip" length="65903180" type="application/octet-stream" sparkle:edSignature="oISs2x/E2iW3Dd2RpnDG6VGhYP78rSHGZOcaC2AMhRvMlvY0wOLC7C3/KJd+GvyZjcS9pV9pDU+OXqBSqx0dCA=="/>
         </item>
     </channel>
 </rss>
