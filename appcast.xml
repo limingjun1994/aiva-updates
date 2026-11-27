@@ -1,0 +1,19 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>AIVA</title>
+        <item>
+            <title>1.1.0</title>
+            <pubDate>Fri, 27 Nov 2026 23:00:56 +0800</pubDate>
+            <link>https://github.com/limingjun1994/aiva-updates/releases</link>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# AIVA 1.1.0
+
+自动更新版本。
+]]></description>
+            <enclosure url="https://github.com/limingjun1994/aiva-updates/releases/download/v1.1.0/AIVA-1.1.0.zip" length="65903180" type="application/octet-stream" sparkle:edSignature="oISs2x/E2iW3Dd2RpnDG6VGhYP78rSHGZOcaC2AMhRvMlvY0wOLC7C3/KJd+GvyZjcS9pV9pDU+OXqBSqx0dCA=="/>
+        </item>
+    </channel>
+</rss>
