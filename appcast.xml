@@ -11,9 +11,9 @@
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <description sparkle:format="markdown"><![CDATA[# AIVA 1.1.4
 
-更新 DT v2 提示词到最新 55 示例版本，并修正 App 内 Prompt 源同步。
+DT v2 提示词同步到最新 55 示例版本；App 内置 Prompt 源与 Prompt 配置页同步。
 ]]></description>
-            <enclosure url="https://github.com/limingjun1994/aiva-updates/releases/download/v1.1.4/AIVA-1.1.4.zip" length="74324754" type="application/octet-stream" sparkle:edSignature="BzvbW4tCI+rzYHMGvqxalDxvDbFhF0MxqGOp3Dy33V3V05zs3RbdaRcgRf//m3yFHCbQBd579rXsenUbI2hhDA=="/>
+            <enclosure url="https://github.com/limingjun1994/aiva-updates/releases/download/v1.1.4/AIVA-1.1.4.zip" length="74324753" type="application/octet-stream" sparkle:edSignature="44Y+zqhtpDRt9T5+cG1d9fYFGF/pz/6ZCawCzcN9Xq1UzqhHP/ddv75GQsaAH2X+uW4fPYWMfBKIulXbNi2YBQ=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/limingjun1994/aiva-updates/releases/download/v1.1.4/AIVA6-5.delta" sparkle:deltaFrom="5" length="1708626" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="y17IJtvZLXdbRyCwdWcZcYriU37NRoUwkfTaT2sBzz3RgYHDWXNHllQd+cdWSx/BYHxvCc9i2tg9HFUa5zDcBA=="/>
                 <enclosure url="https://github.com/limingjun1994/aiva-updates/releases/download/v1.1.4/AIVA6-4.delta" sparkle:deltaFrom="4" length="2725174" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yOdXDtS59TxjiT043x6fNZl8fabx+3h52+tmeQhmSD85IDZJ1igS2gDA5HtnUyd1sB6WIQxrY65D4yBhfOuzDQ=="/>
