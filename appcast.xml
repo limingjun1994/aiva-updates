@@ -3,6 +3,26 @@
     <channel>
         <title>AIVA</title>
         <item>
+            <title>1.1.5</title>
+            <pubDate>Tue, 22 Dec 2026 21:18:56 +0800</pubDate>
+            <link>https://github.com/limingjun1994/aiva-updates/releases</link>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>1.1.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# AIVA 1.1.5
+
+修复旧版 runtime/config.toml 缺少 [dt] 导致升级后仍走 legacy 输出的问题；保留用户配置并自动补齐缺失配置段。同步 DT v2 最新 58 示例提示词。
+]]></description>
+            <enclosure url="https://github.com/limingjun1994/aiva-updates/releases/download/v1.1.5/AIVA-1.1.5.zip" length="76277919" type="application/octet-stream" sparkle:edSignature="BzMf42Tc/noQjhj4D9v89lK9qsxQnv7BK7TgVZZRh7UiDwyZTipEmJz/eET7CwA8b+Lw7ZhexbaGqm31NAUaDg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/limingjun1994/aiva-updates/releases/download/v1.1.5/AIVA7-6.delta" sparkle:deltaFrom="6" length="724434" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Qa4GybWd0LAL8LJRduQ25dQ5ilhLHTF/VyjKZTgDIY2b5EacjAYLTiIihfMSqjTo2Ut9rVMUtf/cJ1pKQhsbBw=="/>
+                <enclosure url="https://github.com/limingjun1994/aiva-updates/releases/download/v1.1.5/AIVA7-5.delta" sparkle:deltaFrom="5" length="2654650" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="m+9/kt1nscIlEeqgG5aQAobsqvOu+S+tBeEEqLjmZqrQc/yVpiWHKwTrY7vxnM2KuH7UCsUTH0tmms9jYRgAAA=="/>
+                <enclosure url="https://github.com/limingjun1994/aiva-updates/releases/download/v1.1.5/AIVA7-4.delta" sparkle:deltaFrom="4" length="3666286" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="CxP3YYJjyklQ3OjczqgiQBpa+kiF/wgpNTh68aThQhMNfjelrrs5NcDQCVuqD2OFevbPNfNWxI78d1CYGCLNBw=="/>
+                <enclosure url="https://github.com/limingjun1994/aiva-updates/releases/download/v1.1.5/AIVA7-3.delta" sparkle:deltaFrom="3" length="3666794" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="90ey8kYIaDH6Ao9VKpdubXQwnxdPpZVsqSF6a7IpjiyH772N4sdpN6kZtRLXiC9g3KwfCBa+EAlmohrdlvZiAQ=="/>
+                <enclosure url="https://github.com/limingjun1994/aiva-updates/releases/download/v1.1.5/AIVA7-2.delta" sparkle:deltaFrom="2" length="3666826" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="g42DbrPO3A/oYrdgcESJ0Pf91d0+4BsFDp/IYHVrj0pwgRiK5F7axFhs1fNEnioWEYXvOgN03yKEfYWeSAfAAQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.1.4</title>
             <pubDate>Tue, 22 Dec 2026 15:36:45 +0800</pubDate>
             <link>https://github.com/limingjun1994/aiva-updates/releases</link>
@@ -13,7 +33,7 @@
 
 DT v2 提示词同步到最新 55 示例版本；App 内置 Prompt 源与 Prompt 配置页同步。
 ]]></description>
-            <enclosure url="https://github.com/limingjun1994/aiva-updates/releases/download/v1.1.4/AIVA-1.1.4.zip" length="74324753" type="application/octet-stream" sparkle:edSignature="44Y+zqhtpDRt9T5+cG1d9fYFGF/pz/6ZCawCzcN9Xq1UzqhHP/ddv75GQsaAH2X+uW4fPYWMfBKIulXbNi2YBQ=="/>
+            <enclosure url="https://github.com/limingjun1994/aiva-updates/releases/download/v1.1.5/AIVA-1.1.4.zip" length="74324753" type="application/octet-stream" sparkle:edSignature="44Y+zqhtpDRt9T5+cG1d9fYFGF/pz/6ZCawCzcN9Xq1UzqhHP/ddv75GQsaAH2X+uW4fPYWMfBKIulXbNi2YBQ=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/limingjun1994/aiva-updates/releases/download/v1.1.4/AIVA6-5.delta" sparkle:deltaFrom="5" length="1708626" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="y17IJtvZLXdbRyCwdWcZcYriU37NRoUwkfTaT2sBzz3RgYHDWXNHllQd+cdWSx/BYHxvCc9i2tg9HFUa5zDcBA=="/>
                 <enclosure url="https://github.com/limingjun1994/aiva-updates/releases/download/v1.1.4/AIVA6-4.delta" sparkle:deltaFrom="4" length="2725174" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yOdXDtS59TxjiT043x6fNZl8fabx+3h52+tmeQhmSD85IDZJ1igS2gDA5HtnUyd1sB6WIQxrY65D4yBhfOuzDQ=="/>
@@ -32,28 +52,11 @@ DT v2 提示词同步到最新 55 示例版本；App 内置 Prompt 源与 Prompt
 
 工具反馈不再等待 TTS 播完；模型先开始下一轮，语音按队列播放。
 ]]></description>
-            <enclosure url="https://github.com/limingjun1994/aiva-updates/releases/download/v1.1.4/AIVA-1.1.3.zip" length="69198592" type="application/octet-stream" sparkle:edSignature="QeZ8puZXBPWjaLGhC2AnQu/Fe+vIV/BIBHh6JjBIfyLRWs6AK4EEtj3PYyeJIjItAJfnR9gAnXGLzelgGrtDCg=="/>
+            <enclosure url="https://github.com/limingjun1994/aiva-updates/releases/download/v1.1.5/AIVA-1.1.3.zip" length="69198592" type="application/octet-stream" sparkle:edSignature="QeZ8puZXBPWjaLGhC2AnQu/Fe+vIV/BIBHh6JjBIfyLRWs6AK4EEtj3PYyeJIjItAJfnR9gAnXGLzelgGrtDCg=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/limingjun1994/aiva-updates/releases/download/v1.1.3/AIVA5-4.delta" sparkle:deltaFrom="4" length="1089262" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="spnDhIcnG0vpeuCZ8WU0RW42dJxkQQ5Roy3+j3Ayx0aOkGJ5EMlpH3LjMbPgb9QcJW6hocE/fVwon1tCs3WFDA=="/>
                 <enclosure url="https://github.com/limingjun1994/aiva-updates/releases/download/v1.1.3/AIVA5-3.delta" sparkle:deltaFrom="3" length="1089342" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="quwyC1DcmCYehYwLNlOlgKJr1kPKSJCPUu63hbjMO6xuX97F8WYUQldpKYGy3nZ5HibPV82W6GZw0TsbeiQkDw=="/>
                 <enclosure url="https://github.com/limingjun1994/aiva-updates/releases/download/v1.1.3/AIVA5-2.delta" sparkle:deltaFrom="2" length="1089550" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8iiF0tWEwBR2jGKOz6nAGWV9reSYO2VNMT67UPj+6tqLx8BkueZratKlsdp2kbUVWlyyhN8VgO88Zl6iYwTFDw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.1.2</title>
-            <pubDate>Sat, 28 Nov 2026 01:46:37 +0800</pubDate>
-            <link>https://github.com/limingjun1994/aiva-updates/releases</link>
-            <sparkle:version>4</sparkle:version>
-            <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# AIVA 1.1.2
-
-修复 idle 自我唤醒被长驻 ASR 标志永久推迟的问题。
-]]></description>
-            <enclosure url="https://github.com/limingjun1994/aiva-updates/releases/download/v1.1.4/AIVA-1.1.2.zip" length="65903697" type="application/octet-stream" sparkle:edSignature="JBNCHZWlr+wHPMrE+VZnVgFA4OhMsks9Yda2O/Ewu9HcF2g/MQwVXkuCr5Ol2b4OwL8r+XrOxcidm4ojOQNcBQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/limingjun1994/aiva-updates/releases/download/v1.1.2/AIVA4-3.delta" sparkle:deltaFrom="3" length="13610" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="sPHE4/gKAMHdl9iHwkvugPJ8UywXbasW81GbIqDTATWj15d164ybAaBFjui+zlvKxKa+cfQHG/sg5TLWrra0Bw=="/>
-                <enclosure url="https://github.com/limingjun1994/aiva-updates/releases/download/v1.1.2/AIVA4-2.delta" sparkle:deltaFrom="2" length="14826" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AeLV9Fu/6QIWOb5qEYEzxOgyx5E4zVI7ccMn8gjzqWbFgCHVMItwqVo3j+yH/+p7kEUSNpoPW2kSEGXlPA2pAQ=="/>
             </sparkle:deltas>
         </item>
     </channel>
